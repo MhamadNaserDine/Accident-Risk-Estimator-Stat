@@ -1,0 +1,7 @@
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large raw dataset
+data/US_Accidents_March23.csv
